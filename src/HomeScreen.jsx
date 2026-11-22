@@ -5,8 +5,24 @@ function HomeScreen() {
     return (
         <div className="HomeScreen">  
             <Nav />
-       
-
+       <h1>Test</h1>
+       <h1>Test</h1>
+       <h1>Test</h1>
+       <h1>Test</h1>
+       <h1>Test</h1>
+       <h1>Test</h1>
+       <h1>Test</h1>
+       <h1>Test</h1>
+       <h1>Test</h1>
+       <h1>Test</h1>
+       <h1>Test</h1>
+       <h1>Test</h1>
+       <h1>Test</h1>
+       <h1>Test</h1>
+       <h1>Test</h1>
+       <h1>Test</h1>
+       <h1>Test</h1>
+       <h1>Test</h1>
 
         {/* Banner */}
         {/* Row */}
