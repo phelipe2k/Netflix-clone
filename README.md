@@ -1,16 +1,74 @@
-# React + Vite
+# Netflix Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto de estudo para desenvolver uma interface inspirada em serviços de streaming, usando React. A aplicação está em desenvolvimento e serve como espaço para praticar componentes, estado e integração com serviços.
 
-Currently, two official plugins are available:
+> Este é um projeto educacional independente, sem vínculo oficial com a Netflix.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Status
 
-## React Compiler
+Atualmente, o projeto inclui:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Uma barra de navegação fixa com logo, avatar e transição acionada pelo scroll.
+- Uma tela inicial em construção.
+- Uma estrutura inicial de estado de usuário com Redux Toolkit.
+- Uma configuração inicial do Firebase Authentication, ainda sem fluxo de autenticação conectado à interface.
 
-## Expanding the ESLint configuration
+As áreas de banner e catálogo ainda são pontos de desenvolvimento.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tecnologias
+
+- React 19
+- Vite 8
+- Redux Toolkit e React Redux
+- Firebase Authentication
+- ESLint
+
+## Requisitos
+
+- Node.js em uma versão compatível com Vite 8.
+- npm.
+
+## Como executar
+
+Na pasta do projeto, instale as dependências:
+
+```bash
+npm ci
+```
+
+Inicie o servidor de desenvolvimento:
+
+```bash
+npm run dev
+```
+
+O Vite mostrará no terminal o endereço local da aplicação.
+
+## Scripts disponíveis
+
+| Comando | Descrição |
+| --- | --- |
+| `npm run dev` | Inicia o servidor de desenvolvimento com atualização automática. |
+| `npm run build` | Gera a versão de produção em `dist/`. |
+| `npm run preview` | Executa localmente uma prévia da versão de produção. |
+| `npm run lint` | Analisa o código com ESLint. |
+
+## Estrutura principal
+
+```text
+public/
+└── assets/
+    └── logo.png
+src/
+├── app/
+│   └── store.js
+├── features/
+│   ├── firebase.js
+│   └── userSlice.js
+├── App.jsx
+├── HomeScreen.jsx
+├── Nav.jsx
+└── main.jsx
+```
+
+Imagens armazenadas em `public/` são acessadas a partir da raiz do site. Por exemplo, `public/assets/logo.png` é referenciada no código como `/assets/logo.png`.
