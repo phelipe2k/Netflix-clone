@@ -28,12 +28,13 @@
 }
 
 .nav__logo {
-  position: fixed;
-  top: 10px;
-  left: 0;
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  transform: translateY(-50%);
   width: 80px;
+  height: 30px;
   object-fit: contain;
-  padding-left: 20px;
   cursor: pointer;
 }
 
