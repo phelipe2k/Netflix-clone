@@ -3,7 +3,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 // No build, o site é servido pelo GitHub Pages em /Netflix-clone/.
-export default defineConfig(({ command }) => ({
+export default defineConfig(({ command, isPreview }) => ({
   plugins: [react()],
-  base: command === 'build' ? '/Netflix-clone/' : '/',
+  base: command === 'build' || isPreview ? '/Netflix-clone/' : '/',
 }))

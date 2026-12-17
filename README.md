@@ -4,6 +4,10 @@ Projeto de estudo para desenvolver uma interface inspirada em serviços de strea
 
 > Este é um projeto educacional independente, sem vínculo oficial com a Netflix.
 
+**🔗 Site no ar: https://phelipe2k.github.io/Netflix-clone/**
+
+Para testar, clique em **Entrar → Assine agora** e crie uma conta com qualquer email e uma senha de pelo menos 6 caracteres (não há verificação de email).
+
 ## Status
 
 Funcionalidades:
@@ -59,6 +63,17 @@ O Vite mostrará no terminal o endereço local da aplicação.
 | `npm run build` | Gera a versão de produção em `dist/`. |
 | `npm run preview` | Executa localmente uma prévia da versão de produção. |
 | `npm run lint` | Analisa o código com ESLint. |
+| `npm run deploy` | Gera o build e publica no GitHub Pages (branch `gh-pages`). |
+
+## Deploy
+
+O site é publicado no GitHub Pages a partir da branch `gh-pages`. Para atualizar o site depois de mudar o código, rode na pasta do projeto:
+
+```bash
+npm run deploy
+```
+
+O build usa a chave do `.env.local`. Como o app roda inteiro no navegador, a chave do TMDB fica visível no JavaScript publicado; use apenas a chave de leitura gratuita do TMDB.
 
 ## Estrutura principal
 
