@@ -22,7 +22,7 @@ function Nav() {
       <div className="nav_contents">
         <img
           onClick={() => navigate("/")}
-          src="/assets/logo.png"
+          src={`${import.meta.env.BASE_URL}assets/logo.png`}
           className="nav__logo"
           alt="Netflix Logo"
         />
