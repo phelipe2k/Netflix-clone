@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useSelector } from "react-redux";
+import { useNavigate } from "react-router-dom";
 import { signOut } from "firebase/auth";
 import { auth } from "../features/firebase";
 import { selectUser } from "../features/userSlice";
@@ -15,6 +16,7 @@ const PLANS = [
 
 function ProfileScreen() {
   const user = useSelector(selectUser);
+  const navigate = useNavigate();
   const [currentPlan, setCurrentPlan] = useState(
     () => localStorage.getItem("plan") ?? "standard"
   );
@@ -57,7 +59,10 @@ function ProfileScreen() {
 
               <button
                 className="profileScreen__signOut"
-                onClick={() => signOut(auth)}
+                onClick={() => {
+                  navigate("/", { replace: true });
+                  signOut(auth);
+                }}
               >
                 Sair
               </button>
