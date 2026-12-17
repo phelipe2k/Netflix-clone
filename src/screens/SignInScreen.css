@@ -1,0 +1,75 @@
+.signInScreen {
+  width: 100%;
+  max-width: 400px;
+  padding: 60px 50px;
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 6px;
+  text-align: left;
+}
+
+.signInScreen form {
+  display: grid;
+  flex-direction: column;
+}
+
+.signInScreen h1 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+}
+
+.signInScreen input {
+  height: 48px;
+  margin-bottom: 14px;
+  padding: 5px 15px;
+  font-size: 1rem;
+  color: #fff;
+  background: #333;
+  border: none;
+  border-radius: 5px;
+  outline-width: 0;
+}
+
+.signInScreen button {
+  margin-top: 20px;
+  padding: 14px 20px;
+  font-size: 1rem;
+  color: #fff;
+  background: #e50914;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.signInScreen button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.signInScreen h4 {
+  margin-top: 30px;
+  font-weight: 400;
+}
+
+.signInScreen__gray {
+  color: #8c8c8c;
+}
+
+.signInScreen__link {
+  cursor: pointer;
+}
+
+.signInScreen__link:hover {
+  text-decoration: underline;
+}
+
+.signInScreen__error {
+  color: #e87c03;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .signInScreen {
+    padding: 40px 24px;
+  }
+}

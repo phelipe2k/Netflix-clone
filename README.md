@@ -6,21 +6,23 @@ Projeto de estudo para desenvolver uma interface inspirada em serviços de strea
 
 ## Status
 
-Atualmente, o projeto inclui:
+Funcionalidades:
 
-- Uma barra de navegação fixa com logo, avatar e transição acionada pelo scroll.
-- Uma tela inicial em construção.
-- Uma estrutura inicial de estado de usuário com Redux Toolkit.
-- Uma configuração inicial do Firebase Authentication, ainda sem fluxo de autenticação conectado à interface.
-
-As áreas de banner e catálogo ainda são pontos de desenvolvimento.
+- Tela inicial (landing) com campo de email e botão "Entrar".
+- Login e cadastro com email e senha via Firebase Authentication.
+- Rotas protegidas com React Router: sem login, só a landing fica acessível.
+- Estado do usuário no Redux, sincronizado com `onAuthStateChanged`.
+- Home com barra de navegação que escurece no scroll, banner com destaque aleatório e fileiras de filmes por categoria (API do TMDB).
+- Tela de perfil com email, escolha de plano (apenas ilustrativa, salva no navegador) e botão de sair.
 
 ## Tecnologias
 
 - React 19
 - Vite 8
+- React Router
 - Redux Toolkit e React Redux
 - Firebase Authentication
+- API do TMDB
 - ESLint
 
 ## Requisitos
@@ -35,6 +37,11 @@ Na pasta do projeto, instale as dependências:
 ```bash
 npm ci
 ```
+
+Configure as integrações:
+
+1. **TMDB (catálogo):** copie `.env.example` para `.env.local` e preencha `VITE_TMDB_API_KEY` com a sua chave (conta gratuita em themoviedb.org → Configurações → API). Sem a chave, o app funciona, mas o catálogo fica vazio.
+2. **Firebase (login):** no console do Firebase, em Authentication → Sign-in method, ative o provedor **Email/senha**.
 
 Inicie o servidor de desenvolvimento:
 
@@ -64,10 +71,17 @@ src/
 │   └── store.js
 ├── features/
 │   ├── firebase.js
+│   ├── tmdb.js
 │   └── userSlice.js
+├── screens/
+│   ├── LoginScreen.jsx
+│   ├── ProfileScreen.jsx
+│   └── SignInScreen.jsx
 ├── App.jsx
+├── Banner.jsx
 ├── HomeScreen.jsx
 ├── Nav.jsx
+├── Row.jsx
 └── main.jsx
 ```
 

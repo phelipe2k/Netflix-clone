@@ -1,8 +1,10 @@
 import { useState, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
 import './Nav.css';
 
 function Nav() {
   const [show, handleShow] = useState(false);
+  const navigate = useNavigate();
 
   useEffect(() => {
     const transitionNavBar = () => {
@@ -19,11 +21,13 @@ function Nav() {
     <div className={`nav ${show ? "nav_black" : ""}`}>
       <div className="nav_contents">
         <img
+          onClick={() => navigate("/")}
           src="/assets/logo.png"
           className="nav__logo"
           alt="Netflix Logo"
         />
         <img
+          onClick={() => navigate("/profile")}
           src="https://loodibee.com/wp-content/uploads/Netflix-avatar-6.png"
           className="nav__avatar"
           alt="User Avatar"

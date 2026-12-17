@@ -1,47 +1,38 @@
 .nav {
-    position: fixed;
-    top: 0;
-    width: 100%;
-    box-sizing: border-box;
-    padding: 10px 20px;
-    height: 50px;
-    background-color: #111;
-    z-index: 1;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 20px;
+  height: 70px;
+  background-color: transparent;
+  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), transparent);
+  z-index: 10;
 
+  /* Animations */
+  transition: all 0.5s ease-in;
+}
 
-
-    /* Animations */
-    transition-timing-function: ease-in;
-    transition: all 0.5s;
+.nav_black {
+  background-color: #111;
 }
 
 .nav_contents {
   display: flex;
   justify-content: space-between;
- }
-
-.nav_black {
-    background-color: #111;
-    height: 70px;
-    width: 100%; 
-
+  align-items: center;
+  height: 100%;
 }
 
 .nav__logo {
-  position: absolute;
-  top: 50%;
-  left: 20px;
-  transform: translateY(-50%);
-  width: 80px;
-  height: 30px;
+  width: 100px;
+  height: 40px;
   object-fit: contain;
   cursor: pointer;
 }
 
 .nav__avatar {
-  position: fixed;
-  right: 20px;
-  width: 30px;
+  width: 32px;
+  border-radius: 4px;
   cursor: pointer;
-
 }
